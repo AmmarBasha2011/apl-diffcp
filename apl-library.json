@@ -1,0 +1,20 @@
+{
+  "name": "diffcp",
+  "package": "diffcp",
+  "version": "1.0.0",
+  "title": "مكتبة diffcp للغة APL",
+  "description": "مكتبة diffcp للغة APL. كلمات عربية للغة APL تلف حزمة diffcp.",
+  "entry": "diffcp_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "diffcp"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "diffcp"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-diffcp"
+}
