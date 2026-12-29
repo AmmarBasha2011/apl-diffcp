@@ -1,3 +1,5 @@
+Last updated: 2026-12-19
+
 # مكتبة diffcp للغة APL
 
 مكتبة diffcp للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `diffcp`.
